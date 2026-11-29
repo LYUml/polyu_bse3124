@@ -4,15 +4,15 @@ AutoCAD Core Engine Console - Copyright 2026 Autodesk, Inc.  All rights reserved
 
 Execution Path:
 C:\Program Files\Autodesk\AutoCAD 2027\accoreconsole.exe
-Current Directory: C:\Users\lyuml-win\Desktop\polyu_bse3124
+Current Directory: C:\Users\username\Desktop\polyu_bse3124
 
 Version Number: X.118.0.0 (UNICODE)
 LogFilePath has been set to the working folder.
 
 ************************MessageBox****************************
 AutoCAD Alert
- C:\Users\lyuml-win\Desktop\polyu_bse3124\05_Calculations\schematic_revision_v02\BSE3124_Final_Rev02.dwg is currently in use by :
- lyuml-win , LYUML-WIN .
+ C:\Users\username\Desktop\polyu_bse3124\05_Calculations\schematic_revision_v02\BSE3124_Final_Rev02.dwg is currently in use by :
+ username , username .
 Would you like to open the file read-only?
 >>>Responding: Yes.
 **************************************************************
@@ -53,11 +53,11 @@ Command: (defun bse-plan-length (d / pts q prev total first closed)
 (((_>  (if (= 1 (logand 1 (cdr (assoc 70 d)))) (setq total (+ total (distance prev first)))))) total)
 BSE-PLAN-LENGTH
 
-Command: (setq auditfile (open "C:/Users/lyuml-win/Desktop/polyu_bse3124/05_Calculations/final_review_v01/native_entities.tsv" "w"))
-#<file "C:/Users/lyuml-win/Desktop/polyu_bse3124/05_Calculations/final_review_v01/native_entities.tsv">
+Command: (setq auditfile (open "C:/Users/username/Desktop/polyu_bse3124/05_Calculations/final_review_v01/native_entities.tsv" "w"))
+#<file "C:/Users/username/Desktop/polyu_bse3124/05_Calculations/final_review_v01/native_entities.tsv">
 
 Command: (write-line (strcat "DRAWING\t" (getvar "DWGPREFIX") (getvar "DWGNAME")) auditfile)
-"DRAWING\tC:\\Users\\lyuml-win\\Desktop\\polyu_bse3124\\05_Calculations\\schematic_revision_v02\\BSE3124_Final_Rev02.dwg"
+"DRAWING\tC:\\Users\\username\\Desktop\\polyu_bse3124\\05_Calculations\\schematic_revision_v02\\BSE3124_Final_Rev02.dwg"
 
 Command: (write-line (strcat "VERSION\t" (getvar "ACADVER")) auditfile)
 "VERSION\t26.0"

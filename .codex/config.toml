@@ -1,13 +1,13 @@
 [mcp_servers.bse3124_autocad]
-command = 'C:\Users\lyuml-win\Desktop\polyu_bse3124\.venv\Scripts\autocad-mcp.exe'
-cwd = 'C:\Users\lyuml-win\Desktop\polyu_bse3124'
+command = 'C:\Users\username\Desktop\polyu_bse3124\.venv\Scripts\autocad-mcp.exe'
+cwd = 'C:\Users\username\Desktop\polyu_bse3124'
 startup_timeout_sec = 60
 tool_timeout_sec = 120
 
 [mcp_servers.bse3124_autocad.env]
 AUTOCAD_MCP_BACKEND = "com"
 CAD_LAUNCH = "never"
-ALLOWED_PATHS = 'C:\Users\lyuml-win\Desktop\polyu_bse3124\05_Calculations'
+ALLOWED_PATHS = 'C:\Users\username\Desktop\polyu_bse3124\05_Calculations'
 DANGEROUS_COMMANDS_ENABLED = "false"
 LISP_POLICY = "read"
-ACADMCP_STATE_DIR = 'C:\Users\lyuml-win\Desktop\polyu_bse3124\05_Calculations\mcp_state'
+ACADMCP_STATE_DIR = 'C:\Users\username\Desktop\polyu_bse3124\05_Calculations\mcp_state'

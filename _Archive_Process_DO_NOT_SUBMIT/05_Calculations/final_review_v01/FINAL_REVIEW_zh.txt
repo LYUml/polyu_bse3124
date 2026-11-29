@@ -75,7 +75,7 @@ AutoCAD2027 Core Console重新原生复开成功，单位毫米；登记对象�
 
 关键资料位置
 作业原题：01_Assignment_Brief/BSE3124 Mini Design Assignment-2.docx
-老师参考：C:/Users/lyuml-win/iCloudDrive/Desktop/y3_s1/bse3124/01_lec/References/Electrical_Schematic_1.pdf、Electrical_Schematic_2.pdf
+老师参考：C:/Users/username/iCloudDrive/Desktop/y3_s1/bse3124/01_lec/References/Electrical_Schematic_1.pdf、Electrical_Schematic_2.pdf
 CLP指南：02_References/Official/GuideToSupply_(V10)_Eng_Final.pdf，2、3、7.4节。
 CLP供电规则：02_References/Official/supplyrules_eng_aug26_R3.pdf，301、304。
 Schneider官方：https://productinfo.se.com/micrologicxuserguide/doca0102-micrologic-x/English/TPC_Protection_b5effd44_T001599619.xml

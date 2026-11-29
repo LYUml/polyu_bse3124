@@ -1,9 +1,9 @@
 REFERENCE AND SYMBOL PROVENANCE
 
-C:\Users\lyuml-win\iCloudDrive\Desktop\y3_s1\bse3124\01_lec\References\Electrical_Schematic_1.pdf
+C:\Users\username\iCloudDrive\Desktop\y3_s1\bse3124\01_lec\References\Electrical_Schematic_1.pdf
 SHA256: 6271d3286d695c08b328ffff85aa0f8a21bf2eccc8b760dddb0d3461737fc676
 
-C:\Users\lyuml-win\iCloudDrive\Desktop\y3_s1\bse3124\01_lec\References\Electrical_Schematic_2.pdf
+C:\Users\username\iCloudDrive\Desktop\y3_s1\bse3124\01_lec\References\Electrical_Schematic_2.pdf
 SHA256: f0415ad88d4738d9cd87568dab1596d3eeb92b027d686913ff7eef9c5615f6d2
 
 C:\ProgramData\Autodesk\MEP 2027\enu\MEPContent\UK\Schematic\Electrical Schematic (UK).dwg

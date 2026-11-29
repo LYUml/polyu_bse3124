@@ -1,9 +1,9 @@
 {
-  "drawing": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3124\\03_Design_Drawings\\BSE3124_Final.dwg",
+  "drawing": "C:\\Users\\username\\Desktop\\polyu_bse3124\\03_Design_Drawings\\BSE3124_Final.dwg",
   "sheets": [
     {
       "layout": "TASK2-LIGHTING-PLAN",
-      "pdf": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3124\\04_Final_Report\\source\\assets\\office-lighting.pdf",
+      "pdf": "C:\\Users\\username\\Desktop\\polyu_bse3124\\04_Final_Report\\source\\assets\\office-lighting.pdf",
       "plot_return": true,
       "scale": "1:75",
       "format": "A3 portrait full bleed",
@@ -30,7 +30,7 @@
     },
     {
       "layout": "TASK2-POWER-PLAN",
-      "pdf": "C:\\Users\\lyuml-win\\Desktop\\polyu_bse3124\\04_Final_Report\\source\\assets\\office-power.pdf",
+      "pdf": "C:\\Users\\username\\Desktop\\polyu_bse3124\\04_Final_Report\\source\\assets\\office-power.pdf",
       "plot_return": true,
       "scale": "1:75",
       "format": "A3 portrait full bleed",

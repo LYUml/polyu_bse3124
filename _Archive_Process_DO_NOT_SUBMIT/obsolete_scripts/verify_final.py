@@ -20,7 +20,7 @@ text='\n'.join(p.extract_text() for p in reader.pages)
 assert 'Task 1' in reader.pages[1].extract_text()
 assert 'Task 2' in reader.pages[5].extract_text()
 assert 'Task 3' in reader.pages[14].extract_text()
-for token in ['24099296D','24034414D','24093229D','592.9','662.6','589.2','49.091','13A FCU']:
+for token in ['Anonymous','Anonymous','Anonymous','592.9','662.6','589.2','49.091','13A FCU']:
  assert token in text,token
 assert 'Ring leg conventional-current bounds' not in text
 for old in ['2216W', '2216 W', '502.9', '447.2', '48.909', 'PROTECTION TBD', 'Task1_answer_draft']:
